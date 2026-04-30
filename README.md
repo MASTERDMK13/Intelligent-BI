@@ -3,7 +3,7 @@ Natural Language to SQL AI powered by LangChain &amp; Gemini
 # ◈ Intelligent BI — Natural Language to SQL
 
 <p align="center">
-  <img src="Working_Diagram.png" alt="Architecture Diagram" width="800"/>
+  <img src="Working Diagram.png" alt="Architecture Diagram" width="800"/>
 </p>
 
 <p align="center">
@@ -258,10 +258,6 @@ Contributions are welcome! Please open an issue first to discuss the change, the
 5. Open a Pull Request
 
 ---
-
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 ---
 
