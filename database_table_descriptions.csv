@@ -1,0 +1,7 @@
+Table,Description
+customers,Information about customers like names and phone numbers.
+orders,Details of every order placed by customers.
+orderdetails,The specific items and prices inside each order.
+products,A list of all items available for sale.
+payments,Records of money received from customers.
+employees,Data about company staff and who they report to.

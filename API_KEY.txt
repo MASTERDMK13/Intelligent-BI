@@ -1,0 +1,3 @@
+ "Gemini": Your API KEY
+ "groq"  : Your API KEY
+ "huggingface: Your API KEY

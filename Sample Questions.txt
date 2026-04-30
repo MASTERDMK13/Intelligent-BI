@@ -1,0 +1,7 @@
+How many total customers do we have in our database?
+
+Who is the customer located in Mumbai?
+
+Which 5 customers have the highest credit limits?
+
+Show me the total number of orders placed by 'Euro+ Shopping Channel
