@@ -16,7 +16,6 @@ Natural Language to SQL AI powered by LangChain &amp; Gemini
   <img src="https://img.shields.io/badge/Streamlit-1.x-red?style=flat-square&logo=streamlit" />
   <img src="https://img.shields.io/badge/MySQL-8.0-orange?style=flat-square&logo=mysql" />
   <img src="https://img.shields.io/badge/Google%20Gemini-3%20Flash-purple?style=flat-square&logo=google" />
-  <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" />
 </p>
 
 ---
