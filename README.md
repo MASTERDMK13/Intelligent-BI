@@ -61,7 +61,7 @@ Stage 6 · OUTPUT LAYER
 ```
 
 <p align="center">
-  <img src="Table_Schema.png" alt="Database Schema" width="600"/>
+  <img src="Table Schema.png" alt="Database Schema" width="600"/>
 </p>
 
 ---
